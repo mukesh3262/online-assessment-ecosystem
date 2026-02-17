@@ -1,0 +1,250 @@
+/* Enhanced Equation Editor Styles */
+
+/* Equation images in editor */
+.equation-image {
+    cursor: pointer;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    padding: 2px;
+    transition: all 0.2s ease;
+    display: inline-block;
+    vertical-align: middle;
+    max-width: 100%;
+    height: auto;
+    margin: 0 2px;
+}
+
+.equation-image:hover {
+    border-color: #007cba;
+    background-color: #f0f8ff;
+    transform: scale(1.02);
+    box-shadow: 0 2px 8px rgba(0, 124, 186, 0.15);
+}
+
+.equation-image:focus {
+    outline: none;
+    border-color: #007cba;
+    box-shadow: 0 0 0 2px rgba(0, 124, 186, 0.2);
+}
+
+/* Enhanced equation editor modal */
+.enhanced-equation-editor {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.enhanced-equation-editor .template-button {
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.enhanced-equation-editor .template-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.enhanced-equation-editor .template-button:active {
+    transform: translateY(0);
+}
+
+.enhanced-equation-editor .symbol-button {
+    transition: all 0.2s ease;
+    min-height: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.enhanced-equation-editor .symbol-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.15);
+}
+
+/* LaTeX input textarea */
+.enhanced-equation-editor .latex-input {
+    font-family: 'Courier New', Monaco, monospace;
+    resize: vertical;
+    min-height: 100px;
+}
+
+.enhanced-equation-editor .latex-input:focus {
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    border-color: #3b82f6;
+}
+
+/* Preview area */
+.enhanced-equation-editor .preview-area {
+    min-height: 150px;
+    background: #fafafa;
+    border: 2px dashed #d1d5db;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+}
+
+.enhanced-equation-editor .preview-area.has-content {
+    background: white;
+    border: 1px solid #d1d5db;
+    border-style: solid;
+}
+
+/* Tab navigation */
+.enhanced-equation-editor .tab-button {
+    position: relative;
+    overflow: hidden;
+}
+
+.enhanced-equation-editor .tab-button.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #3b82f6;
+    border-radius: 1px;
+}
+
+/* Category grid */
+.enhanced-equation-editor .category-grid {
+    display: grid;
+    gap: 8px;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+}
+
+/* Template list */
+.enhanced-equation-editor .template-list {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.enhanced-equation-editor .template-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.enhanced-equation-editor .template-list::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 3px;
+}
+
+.enhanced-equation-editor .template-list::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+}
+
+.enhanced-equation-editor .template-list::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Animations */
+.enhanced-equation-editor .fade-in {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .enhanced-equation-editor {
+        max-width: 95vw;
+        max-height: 90vh;
+    }
+    
+    .enhanced-equation-editor .category-grid {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    }
+    
+    .enhanced-equation-editor .template-button {
+        padding: 8px;
+        font-size: 0.8rem;
+    }
+    
+    .enhanced-equation-editor .symbol-button {
+        min-height: 50px;
+        font-size: 1.2em;
+    }
+}
+
+/* TinyMCE specific overrides */
+.tox-dialog-wrap .enhanced-equation-editor {
+    max-width: none;
+    width: 100%;
+}
+
+/* Loading state */
+.enhanced-equation-editor .loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #3498db;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Search input */
+.enhanced-equation-editor .search-input {
+    position: relative;
+}
+
+.enhanced-equation-editor .search-input::before {
+    content: '🔍';
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    opacity: 0.5;
+}
+
+.enhanced-equation-editor .search-input input {
+    padding-left: 40px;
+}
+
+/* Help section */
+.enhanced-equation-editor .help-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.enhanced-equation-editor .help-section h4 {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.enhanced-equation-editor .help-section code {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 2px 6px;
+    border-radius: 4px;
+    color: #e2e8f0;
+}
+
+/* Success states */
+.enhanced-equation-editor .success-highlight {
+    background: #ecfdf5;
+    border-color: #10b981;
+    color: #047857;
+}
+
+.enhanced-equation-editor .success-highlight:hover {
+    background: #d1fae5;
+}

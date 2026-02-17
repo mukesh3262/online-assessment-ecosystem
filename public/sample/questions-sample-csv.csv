@@ -1,0 +1,11 @@
+Code,Type,Tags,Subject,Question,Solution,Option,Option Is Correct,Option Is File,Answer,Positive Marks,Negative Marks,Not Attempted Marks,Answer Case Sensitive,Answer Alternative
+Q101,mcq,Math,Physics,Ut impedit quos sint alias odit soluta rerum.,Quis iusto repudiandae porro id fugit rerum ex.,es,Yes,No,,4,-2,0,,
+Q101,mcq,Math,Physics,Ut impedit quos sint alias odit soluta rerum.,Quis iusto repudiandae porro id fugit rerum ex.,dolor,No,No,,4,-2,0,,
+Q101,mcq,Math,Physics,Ut impedit quos sint alias odit soluta rerum.,Quis iusto repudiandae porro id fugit rerum ex.,voluptatem,No,No,,4,-2,0,,
+Q101,mcq,Math,Physics,Ut impedit quos sint alias odit soluta rerum.,Quis iusto repudiandae porro id fugit rerum ex.,https://res.cloudinary.com/demo/basketball_shot.jpg,No,Yes,dolor,4,-2,0,,
+Q102,blanks,"X, Phy",Biology,Laboriosam quae voluptatibus inventore aut quisquam molestias.,Placeat corrupti unde sit accusamus rerum repudiandae sapiente.,expedita,No,No,o654,4,-2,0,No,
+Q103,mcq,"X, Phy",Chemistry,What is the formula for kinetic energy?,The formula is \( KE = \frac{1}{2} m v^2 \).,opt1,Yes,No,opt1,4,-2,0,,
+Q103,mcq,"X, Phy",Chemistry,What is the formula for kinetic energy?,The formula is \( KE = \frac{1}{2} m v^2 \).,opt2,No,No,,4,-2,0,,
+Q103,mcq,"X, Phy",Chemistry,What is the formula for kinetic energy?,The formula is \( KE = \frac{1}{2} m v^2 \).,opt3,No,No,,4,-2,0,,
+Q103,mcq,"X, Phy",Chemistry,What is the formula for kinetic energy?,The formula is \( KE = \frac{1}{2} m v^2 \).,opt4,No,No,,4,-2,0,,
+Q104,blanks,"X, Phy",Biology,Question 4,Solution 4,expedita,No,No,ansq4,4,-2,0,No,ansq4

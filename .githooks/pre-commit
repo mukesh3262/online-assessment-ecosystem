@@ -1,0 +1,15 @@
+#!/bin/bash
+
+# Pre-commit hook to auto-discover permissions
+echo "🔍 Checking for new permissions..."
+
+# Run permission discovery
+php artisan permissions:auto-discover --force
+
+# Check if Helper.php was modified
+if git diff --cached --name-only | grep -q "app/Helpers/Helper.php"; then
+    echo "📝 Helper.php permissions updated"
+    git add app/Helpers/Helper.php
+fi
+
+echo "✅ Permission check complete"

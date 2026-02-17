@@ -1,0 +1,5 @@
+Type,Tags,Subject,Question,Solution,Option 1,Option 2,Option 3,Option 4,Option Is Correct,Answer,Correct Answer Marks,Incorrect Answer Marks,Answer Not Attempted Marks,Answer Case Sensitive,Answer Alternative
+mcq,"Physics, 11th",Physics,What is the unit of power?,,Newton,Joule,Watt,Pascal,Option 1,,5,-2,0,,
+mcq,"Chemistry, 11th",Chemistry,Atomic number of Oxygen is?,Oxygen has atomic number 8.,https://res.cloudinary.com/demo/basketball_shot.jpg,7,8,9,Option 3,,5,-2,0,,
+blanks,"Physics, 11th",Physics,The SI unit of force is _______.,"Force is measured in newtons (N), the SI unit.",,,,,,newton,4,-1,0,No,
+blanks,"Chemistry, 12th",Chemistry,The chemical formula of common salt is _______.,,,,,,,NaCl,4,-1,0,Yes,nacl

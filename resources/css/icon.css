@@ -1,0 +1,164 @@
+@font-face {
+    font-family: 'icomoon';
+    src:  url('../fonts/icomoon.eot?egv0oa');
+    src:  url('../fonts/icomoon.eot?egv0oa#iefix') format('embedded-opentype'),
+      url('../fonts/icomoon.ttf?egv0oa') format('truetype'),
+      url('../fonts/icomoon.woff?egv0oa') format('woff'),
+      url('../fonts/icomoon.svg?egv0oa#icomoon') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: block;
+  }
+
+  .custom-icon {
+    /* use !important to prevent issues with browser extensions that change fonts */
+    font-family: 'icomoon' !important;
+    speak: never;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+
+    /* Better Font Rendering =========== */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .icon-user:before {
+    content: "\e900";
+  }
+  .icon-view:before {
+    content: "\e901";
+  }
+  .icon-view-off:before {
+    content: "\e902";
+  }
+  .icon-wrong-circle-02-filled:before {
+    content: "\e903";
+    color: #f8796f;
+  }
+  .icon-alert-02:before {
+    content: "\e904";
+  }
+  .icon-analytics-up:before {
+    content: "\e906";
+  }
+  .icon-arrow-down-01:before {
+    content: "\e907";
+  }
+  .icon-arrow-left-01:before {
+    content: "\e908";
+  }
+  .icon-arrow-right-01:before {
+    content: "\e909";
+  }
+  .icon-arrow-up-01:before {
+    content: "\e90a";
+  }
+  .icon-calendar-03:before {
+    content: "\e90b";
+  }
+  .icon-call-02:before {
+    content: "\e90c";
+  }
+  .icon-cancel-01:before {
+    content: "\e90d";
+  }
+  .icon-cancel-circle:before {
+    content: "\e90e";
+  }
+  .icon-checkmark-circle-02:before {
+    content: "\e90f";
+  }
+  .icon-checkmark-circle-02-filled:before {
+    content: "\e910";
+    color: #67d777;
+  }
+  .icon-clock-01:before {
+    content: "\e911";
+  }
+  .icon-clock-05:before {
+    content: "\e912";
+  }
+  .icon-computer-video-call:before {
+    content: "\e914";
+  }
+  .icon-dashboard-square-setting:before {
+    content: "\e915";
+  }
+  .icon-document-validation:before {
+    content: "\e916";
+  }
+  .icon-document-wrong:before {
+    content: "\e917";
+  }
+  .icon-edit-02:before {
+    content: "\e918";
+  }
+  .icon-flag-03:before {
+    content: "\e919";
+  }
+  .icon-help-circle-1:before {
+    content: "\e91b";
+  }
+  .icon-laptop-phone-sync:before {
+    content: "\e91c";
+  }
+  .icon-location-01:before {
+    content: "\e91d";
+  }
+  .icon-logout-01:before {
+    content: "\e91e";
+  }
+  .icon-mail-01:before {
+    content: "\e91f";
+  }
+  .icon-mail-open-01:before {
+    content: "\e920";
+  }
+  .icon-megaphone-01:before {
+    content: "\e921";
+  }
+  .icon-menu-01:before {
+    content: "\e922";
+  }
+  .icon-notification-02:before {
+    content: "\e923";
+  }
+  .icon-progress-04:before {
+    content: "\e924";
+  }
+  .icon-repeat:before {
+    content: "\e925";
+  }
+  .icon-rocket-01:before {
+    content: "\e926";
+  }
+  .icon-search-01:before {
+    content: "\e927";
+  }
+  .icon-security-check:before {
+    content: "\e929";
+  }
+  .icon-security-lock:before {
+    content: "\e92a";
+  }
+  .icon-square-lock-02:before {
+    content: "\e92b";
+  }
+  .icon-task-daily-01:before {
+    content: "\e92d";
+  }
+  .icon-facebook:before {
+    content: "\e905";
+  }
+  .icon-linkedIn:before {
+    content: "\e913";
+  }
+  .icon-x:before {
+    content: "\e91a";
+  }
+  .icon-instagram:before {
+    content: "\e928";
+  }

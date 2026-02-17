@@ -1,0 +1,91 @@
+version: '3.8'
+
+services:
+  # PHP/Apache service
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: xamnow_app
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    volumes:
+      - ./:/var/www/html
+      - ./storage:/var/www/html/storage
+      - ./bootstrap/cache:/var/www/html/bootstrap/cache
+    networks:
+      - xamnow_network
+    depends_on:
+      - mysql
+      - redis
+    environment:
+      - APACHE_RUN_USER=www-data
+      - APACHE_RUN_GROUP=www-data
+
+  # MySQL service
+  mysql:
+    image: mysql:8.0
+    container_name: xamnow_mysql
+    restart: unless-stopped
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_DATABASE: online-assessment_staging2
+      MYSQL_ROOT_PASSWORD: ur48x
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+      - xamnow_network
+
+  # phpMyAdmin service
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    container_name: xamnow_phpmyadmin
+    restart: unless-stopped
+    ports:
+      - "8081:80"
+    environment:
+      PMA_HOST: mysql
+      PMA_PORT: 3306
+      PMA_USER: root
+      PMA_PASSWORD: ur48x
+    networks:
+      - xamnow_network
+    depends_on:
+      - mysql
+
+  # Redis service
+  redis:
+    image: redis:7-alpine
+    container_name: xamnow_redis
+    restart: unless-stopped
+    ports:
+      - "6380:6379"
+    networks:
+      - xamnow_network
+    volumes:
+      - redis_data:/data
+
+  # Node.js service for building assets
+  node:
+    image: node:20-alpine
+    container_name: xamnow_node
+    working_dir: /var/www/html
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./:/var/www/html
+    networks:
+      - xamnow_network
+    command: tail -f /dev/null
+
+networks:
+  xamnow_network:
+    driver: bridge
+
+volumes:
+  mysql_data:
+    driver: local
+  redis_data:
+    driver: local

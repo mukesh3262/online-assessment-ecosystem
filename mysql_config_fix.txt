@@ -1,0 +1,8 @@
+# Add this to your MySQL configuration file (my.ini or my.cnf)
+# Usually located at: C:\xampp\mysql\bin\my.ini
+
+[mysqld]
+sql_mode = "STRICT_TRANS_TABLES,NO_ZERO_DATE,NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"
+
+# Or use this more permissive setting:
+# sql_mode = ""
